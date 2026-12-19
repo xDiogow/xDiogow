@@ -1,15 +1,9 @@
-<h1 align="center">Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif">, I'm Diogo</h1>
+<h1 align="center">Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif">, I'm xDiogow</h1>
 <h3 align="center">A passionate backend dev</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=xdiogow&label=Profile%20views&color=0e75b6&style=flat" alt="xdiogow" /> </p>
 
 - 🌱 I’m currently learning **Golang**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.hackerrank.com/diogow" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="diogow" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/xDiogow" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="d1og0" height="30" width="40" /></a>
-</p>
 
 ---
 
